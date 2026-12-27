@@ -1,0 +1,1 @@
+{"description":"Favorite-theta prediction market bot for predicted-predictions-week-01 on predicted.gg","engines":{"node":">=22"},"name":"panen-peluang-tenang","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","flatten":"BOT_MODE=flatten ONCE=1 node bot.mjs"},"type":"module","version":"1.0.0"}
