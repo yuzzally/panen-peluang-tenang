@@ -1,0 +1,8 @@
+# Secrets and runtime state never belong in the entry repo.
+.env
+*.key
+agent-private.json
+bot-state.json
+race-state.json
+output/
+node_modules/
