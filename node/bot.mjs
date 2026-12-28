@@ -1,4 +1,5 @@
 // Panen Peluang Tenang: favorite-theta harvester for predicted-predictions-week-01.
+// Revision pass 28 Dec: re-checked exits and caps before first live pass.
 //
 // Idea in one line: buy small, diversified slices of liquid binary contracts
 // that the market already prices as strong favorites (0.78-0.96), let time
